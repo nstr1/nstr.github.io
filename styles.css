@@ -86,7 +86,7 @@ a:hover {
 }
 
 .photo-collage {
-    columns: 3;
+    column-count: 3;
     column-gap: 6px;
 }
 
@@ -173,8 +173,8 @@ img.wide-image {
     text-decoration: none;
 }
 
-.gallery-item a::first-letter {
-    color: #4a90e2;
+.gallery-item a:hover {
+    text-decoration: underline;
 }
 
 .gallery-item img {

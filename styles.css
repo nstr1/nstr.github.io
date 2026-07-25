@@ -86,28 +86,26 @@ a:hover {
 }
 
 .photo-collage {
-    display: flex;
-    overflow-x: auto;
-    height: 70vh;
-    gap: 6px;
+    column-count: 3;
+    column-gap: 6px;
 }
 
 .photo-collage img {
-    height: 100%;
-    width: auto;
-    flex-shrink: 0;
+    width: 100%;
+    height: auto;
     display: block;
     margin: 0;
-    object-fit: fill;
+    margin-bottom: 6px;
+    break-inside: avoid;
 }
 
 .photo-collage img.wide {
-    /* natural width handled by height: 100% + width: auto */
+    /* unused in column layout */
 }
 
 @media (max-width: 600px) {
     .photo-collage {
-        height: 50vh;
+        column-count: 2;
     }
 }
 
